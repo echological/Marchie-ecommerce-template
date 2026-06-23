@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Marchie - Fashion Ecommerce Template</title>
+  <meta name="description" content="Template ecommerce pakaian wanita dengan Bootstrap 5, siap integrasi Thymeleaf.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+  <link href="assets/css/components.css" rel="stylesheet">
+  <link href="assets/css/pages.css" rel="stylesheet">
+  <link href="assets/css/responsive.css" rel="stylesheet">
+</head>
+<body data-page="home">
+<div class="page-shell">
+  <!-- Thymeleaf fragment candidate: fragments/header :: siteHeader -->
+  <div class="c-topbar py-2">
+    <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center gap-1">
+      <span><i class="bi bi-gift me-1"></i> Promo pembukaan: MARCHIE20 untuk koleksi dress</span>
+      <a class="text-white text-decoration-none" href="https://shopee.co.id/marchieid" target="_blank" rel="noopener">Official Shopee: marchieid <i class="bi bi-box-arrow-up-right ms-1"></i></a>
+    </div>
+  </div>
+  <nav class="navbar navbar-expand-lg sticky-top c-navbar" data-component="site-header">
+    <div class="container">
+      <a class="navbar-brand c-brand" href="index.html"><span class="c-brand__mark c-brand__mark--image"><img class="c-brand__logo" src="assets/img/icons/marchie.png" alt="Marchie logo"></span><span>Marchie</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainNav" aria-controls="mainNav" aria-expanded="false" aria-label="Toggle navigation"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link c-nav-link is-active" href="index.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link c-nav-link" href="pages/products.html">Produk</a></li>
+          <li class="nav-item"><a class="nav-link c-nav-link" href="#promo">Promo</a></li>
+          <li class="nav-item"><a class="nav-link c-nav-link" href="pages/dashboard.html">Dashboard</a></li>
+        </ul>
+        <div class="d-flex align-items-center gap-2">
+          <a class="c-icon-btn" href="pages/products.html" aria-label="Cari produk"><i class="bi bi-search"></i></a>
+          <div class="dropdown">
+            <button class="c-icon-btn" type="button" data-bs-toggle="dropdown" aria-expanded="false" aria-label="Notifikasi"><i class="bi bi-bell"></i><span class="c-icon-badge" data-notification-count>0</span></button>
+            <div class="dropdown-menu dropdown-menu-end p-2 c-notification-menu"><div class="px-2 py-2 d-flex justify-content-between"><strong>Notifikasi</strong><a class="link-brand small" href="pages/dashboard.html#notifications">Lihat semua</a></div><div data-notification-list></div></div>
+          </div>
+          <a class="c-icon-btn" href="pages/cart.html" aria-label="Cart"><i class="bi bi-bag"></i><span class="c-icon-badge" data-cart-count>0</span></a>
+          <a class="btn btn-outline-brand d-none d-md-inline-flex" href="pages/login.html">Login</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="p-hero" data-section="hero">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6">
+            <span class="section-eyebrow"><i class="bi bi-stars"></i> Marchie women's fashion ecommerce</span>
+            <h1 class="p-hero__title mb-4">Soft feminine looks, ready to sell.</h1>
+            <p class="lead text-muted-soft mb-4">Template ecommerce lengkap untuk Marchie: katalog pakaian wanita, kategori, varian, diskon, promosi, dashboard user, SSO UI, cart, checkout, dan notifikasi.</p>
+            <div class="d-flex flex-wrap gap-2 mb-4">
+              <a class="btn btn-brand btn-lg" href="pages/products.html">Belanja sekarang</a>
+              <a class="btn btn-outline-brand btn-lg" href="#promo">Lihat promo</a>
+            </div>
+            <div class="row g-3">
+              <div class="col-4"><strong class="h4 d-block mb-0">120+</strong><span class="small text-muted-soft">Produk</span></div>
+              <div class="col-4"><strong class="h4 d-block mb-0">6</strong><span class="small text-muted-soft">Kategori</span></div>
+              <div class="col-4"><strong class="h4 d-block mb-0">4.8</strong><span class="small text-muted-soft">Rating</span></div>
+            </div>
+          </div>
+          <div class="col-lg-6">
+            <!-- Thymeleaf fragment candidate: fragments/promo-carousel :: heroPromoCarousel -->
+            <div id="marchiePromoCarousel" class="carousel slide p-promo-carousel" data-bs-ride="carousel" data-bs-interval="4500" data-component="promo-carousel">
+              <div class="carousel-indicators p-promo-carousel__indicators" data-promo-carousel-indicators></div>
+              <div class="carousel-inner" data-promo-carousel-items>
+                <div class="carousel-item active">
+                  <article class="p-promo-slide p-promo-slide--pink" data-component="promo-carousel-slide">
+                    <div class="p-promo-slide__content">
+                      <span class="section-eyebrow text-white"><i class="bi bi-stars"></i> Promo Marchie</span>
+                      <h2 class="p-promo-slide__title">Loading promo...</h2>
+                      <p class="p-promo-slide__description">Promo carousel akan dirender dari <code>MarchieData.heroPromos</code>.</p>
+                    </div>
+                  </article>
+                </div>
+              </div>
+              <button class="carousel-control-prev" type="button" data-bs-target="#marchiePromoCarousel" data-bs-slide="prev" aria-label="Promo sebelumnya">
+                <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              </button>
+              <button class="carousel-control-next" type="button" data-bs-target="#marchiePromoCarousel" data-bs-slide="next" aria-label="Promo berikutnya">
+                <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              </button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="p-feature-strip" data-section="service-highlights">
+      <div class="container">
+        <div class="row g-3">
+          <div class="col-md-4"><div class="c-stat-card shadow-soft"><i class="bi bi-shield-check text-primary-brand me-2"></i><strong>SSO Ready</strong><p class="small text-muted-soft mb-0">UI login Google/Facebook siap disambungkan backend.</p></div></div>
+          <div class="col-md-4"><div class="c-stat-card shadow-soft"><i class="bi bi-tags text-primary-brand me-2"></i><strong>Promo Engine</strong><p class="small text-muted-soft mb-0">Voucher, diskon produk, dan campaign banner.</p></div></div>
+          <div class="col-md-4"><div class="c-stat-card shadow-soft"><i class="bi bi-code-slash text-primary-brand me-2"></i><strong>Thymeleaf Friendly</strong><p class="small text-muted-soft mb-0">Struktur section jelas dan konsisten.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section-padding" data-section="categories">
+      <div class="container">
+        <div class="text-center mb-5"><span class="section-eyebrow">Kategori</span><h2 class="section-title display-6">Shop by mood and occasion</h2><p class="section-subtitle mx-auto">Kategori dibuat sebagai data-driven block agar mudah diganti dengan <code>th:each</code>.</p></div>
+        <div class="row g-3" data-category-grid></div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-surface" data-section="featured-products">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4">
+          <div><span class="section-eyebrow">Featured</span><h2 class="section-title display-6 mb-0">Pilihan minggu ini</h2></div>
+          <a class="btn btn-outline-brand" href="pages/products.html">Lihat semua produk</a>
+        </div>
+        <div class="row g-4" data-featured-products></div>
+      </div>
+    </section>
+
+    <section id="promo" class="section-padding" data-section="promotions">
+      <div class="container">
+        <div class="text-center mb-5"><span class="section-eyebrow">Seller promotion</span><h2 class="section-title display-6">Promosi aktif</h2><p class="section-subtitle mx-auto">Block promo untuk campaign, voucher, free shipping, bundle, dan flash sale.</p></div>
+        <div class="row g-4" data-promo-grid></div>
+      </div>
+    </section>
+
+    <section class="section-padding bg-cream" data-section="developer-note">
+      <div class="container container-narrow">
+        <div class="thymeleaf-note rounded-brand p-4">
+          <h2 class="h5 fw-bold">Catatan integrasi Thymeleaf</h2>
+          <p class="mb-0">Header/footer bisa dipindah ke fragment. Product card, category, promo, order, dan notification block sudah punya marker <code>data-component</code>/<code>data-section</code> supaya developer mudah mapping ke model Spring MVC.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="c-footer pt-5 pb-4" data-component="site-footer">
+    <div class="container">
+      <div class="row g-4">
+        <div class="col-lg-4"><a class="c-brand text-white mb-3" href="index.html"><span class="c-brand__mark c-brand__mark--image"><img class="c-brand__logo" src="assets/img/icons/marchie.png" alt="Marchie logo"></span><span>Marchie</span></a><p>Template ecommerce fashion wanita yang clean, premium, dan mudah dikembangkan.</p><a href="https://shopee.co.id/marchieid" target="_blank" rel="noopener">Kunjungi Shopee Marchie</a></div>
+        <div class="col-6 col-lg-2"><h3 class="h6 text-white">Shop</h3><ul class="list-unstyled small d-grid gap-2"><li><a href="pages/products.html">Produk</a></li><li><a href="#promo">Promo</a></li><li><a href="pages/cart.html">Cart</a></li></ul></div>
+        <div class="col-6 col-lg-2"><h3 class="h6 text-white">Akun</h3><ul class="list-unstyled small d-grid gap-2"><li><a href="pages/login.html">Login</a></li><li><a href="pages/dashboard.html">Dashboard</a></li><li><a href="pages/checkout.html">Checkout</a></li></ul></div>
+        <div class="col-lg-4"><h3 class="h6 text-white">Newsletter</h3><p class="small">Dapatkan update koleksi dan promo terbaru.</p><div class="input-group"><input class="form-control" type="email" placeholder="email@example.com"><button class="btn btn-brand" type="button">Subscribe</button></div></div>
+      </div>
+      <hr class="border-secondary my-4">
+      <div class="d-flex flex-column flex-md-row justify-content-between gap-2 small"><span>&copy; 2026 Marchie Template.</span><span>Bootstrap 5.3.8 &middot; CSS/JS separated &middot; Thymeleaf ready</span></div>
+    </div>
+  </footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="assets/data/mock-products.js"></script>
+<script src="assets/js/main.js"></script>
+<script src="assets/js/notifications.js"></script>
+<script src="assets/js/home.js"></script>
+<script src="assets/js/chat.js"></script>
+</body>
+</html>

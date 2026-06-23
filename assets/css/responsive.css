@@ -1,0 +1,19 @@
+﻿/* Responsive overrides only. */
+@media (max-width: 991.98px) {
+  .section-padding { padding: 3.5rem 0; }
+  .p-hero { padding: 3.5rem 0; }
+  .p-promo-slide { min-height: 26rem; padding: 2rem; }
+  .p-promo-slide__visual { width: 8rem; height: 8rem; right: 1.5rem; bottom: 1.5rem; }
+  .p-promo-slide__discount { font-size: 2rem; }
+  .p-filter-card { position: static; }
+}
+@media (max-width: 767.98px) {
+  .c-topbar { font-size: .76rem; }
+  .p-hero__title { font-size: clamp(2.35rem, 14vw, 3.5rem); }
+  .p-promo-carousel { border-radius: 1.4rem; }
+  .p-promo-slide { min-height: 24rem; padding: 1.5rem; align-items: start; }
+  .p-promo-slide__visual { width: 6.5rem; height: 6.5rem; right: 1rem; bottom: 3.25rem; }
+  .p-promo-slide__discount { font-size: 1.55rem; }
+  .section-padding { padding: 3rem 0; }
+  .c-product-media { min-height: 14rem; }
+}

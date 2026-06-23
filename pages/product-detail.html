@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="id">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Detail Produk - Marchie</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css" rel="stylesheet">
+  <link href="../assets/css/main.css" rel="stylesheet">
+  <link href="../assets/css/components.css" rel="stylesheet">
+  <link href="../assets/css/pages.css" rel="stylesheet">
+  <link href="../assets/css/responsive.css" rel="stylesheet">
+</head>
+<body data-page="product-detail">
+<div class="page-shell">
+  <nav class="navbar navbar-expand-lg sticky-top c-navbar" data-component="site-header">
+    <div class="container">
+      <a class="navbar-brand c-brand" href="../index.html"><span class="c-brand__mark c-brand__mark--image"><img class="c-brand__logo" src="../assets/img/icons/marchie.png" alt="Marchie logo"></span><span>Marchie</span></a>
+      <div class="ms-auto d-flex align-items-center gap-2">
+        <a class="c-icon-btn" href="products.html" aria-label="Cari produk"><i class="bi bi-search"></i></a>
+        <a class="c-icon-btn" href="cart.html" aria-label="Cart"><i class="bi bi-bag"></i><span class="c-icon-badge" data-cart-count>0</span></a>
+        <a class="btn btn-outline-brand" href="login.html">Login</a>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="section-padding" data-section="product-detail"><div class="container"><div class="row g-5 align-items-center" data-product-detail></div></div></section>
+    <section class="section-padding bg-surface" data-section="related-products">
+      <div class="container">
+        <div class="d-flex flex-column flex-md-row justify-content-between align-items-md-end gap-3 mb-4"><div><span class="section-eyebrow">Related</span><h2 class="section-title h1 mb-0">Produk serupa</h2></div><a class="btn btn-outline-brand" href="products.html">Semua produk</a></div>
+        <div class="row g-4" data-related-products></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="c-footer py-4" data-component="site-footer"><div class="container small d-flex justify-content-between"><span>&copy; 2026 Marchie.</span><a href="products.html">Produk</a></div></footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+<script src="../assets/data/mock-products.js"></script>
+<script src="../assets/js/main.js"></script>
+<script src="../assets/js/products.js"></script>
+<script src="../assets/js/chat.js"></script>
+</body>
+</html>
